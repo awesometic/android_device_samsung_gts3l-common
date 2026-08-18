@@ -327,7 +327,8 @@ PRODUCT_PACKAGES += \
     init.target.rc \
     ueventd.qcom.rc \
     wifi_qcom.rc \
-    wifi_sec.rc
+    wifi_sec.rc \
+    zz.camera-provider.rc
 
 # Recovery
 PRODUCT_COPY_FILES += \
